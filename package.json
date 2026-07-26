@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/workflow-graph",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Workflow DAG validation, deterministic layers, and fingerprints.",
   "keywords": [
     "graph",
